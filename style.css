@@ -1,0 +1,301 @@
+/* ==========================
+   GLOBAL STYLES
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#eef5ff,#d6e4ff);
+    color:#333;
+    min-height:100vh;
+}
+
+.page{
+    padding:30px;
+}
+
+/* ==========================
+   HEADINGS
+========================== */
+
+h1{
+    background:linear-gradient(90deg,#003366,#00509d);
+    color:white;
+    text-align:center;
+    padding:20px;
+    font-size:34px;
+    letter-spacing:1px;
+    box-shadow:0 4px 10px rgba(0,0,0,.2);
+}
+
+h2{
+    color:#003366;
+    margin-bottom:15px;
+}
+
+/* ==========================
+   DASHBOARD BUTTONS
+========================== */
+
+.menu{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+    margin-top:50px;
+}
+
+.menu a{
+    width:220px;
+    padding:18px;
+    text-decoration:none;
+    text-align:center;
+    color:white;
+    background:linear-gradient(135deg,#3498db,#2c3e50);
+    border-radius:12px;
+    font-size:20px;
+    font-weight:bold;
+    transition:.3s;
+    box-shadow:0 6px 15px rgba(0,0,0,.2);
+}
+
+.menu a:hover{
+    transform:translateY(-6px);
+    background:linear-gradient(135deg,#27ae60,#2ecc71);
+    box-shadow:0 10px 20px rgba(0,0,0,.3);
+}
+
+/* ==========================
+   LIST & TAG CONTAINERS
+========================== */
+
+.list-container,
+.tag-container{
+    background:white;
+    margin:25px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 6px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.list-container:hover,
+.tag-container:hover{
+    transform:translateY(-5px);
+    box-shadow:0 12px 25px rgba(0,0,0,.25);
+}
+
+.list-container ul,
+.list-container ol,
+.list-container dl{
+    margin-left:35px;
+    line-height:2;
+}
+
+/* ==========================
+   TABLES
+========================== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 6px 15px rgba(0,0,0,.2);
+}
+
+th{
+    background:#003366;
+    color:white;
+    padding:15px;
+}
+
+td{
+    padding:14px;
+}
+
+th,
+td{
+    border:1px solid #ccc;
+    text-align:center;
+}
+
+tr:nth-child(even){
+    background:#f4f8ff;
+}
+
+tr:hover{
+    background:#d6ecff;
+    transition:.3s;
+}
+
+/* ==========================
+   LINKS
+========================== */
+
+a{
+    color:#00509d;
+    font-weight:bold;
+}
+
+a:hover{
+    color:#27ae60;
+}
+
+/* ==========================
+   IMAGES
+========================== */
+
+img{
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.25);
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+button,
+input[type=submit],
+input[type=reset]{
+
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    color:white;
+    font-size:16px;
+    transition:.3s;
+}
+
+input[type=submit]{
+    background:#27ae60;
+}
+
+input[type=submit]:hover{
+    background:#219150;
+}
+
+input[type=reset]{
+    background:#e74c3c;
+}
+
+input[type=reset]:hover{
+    background:#c0392b;
+}
+
+/* ==========================
+   FORMS
+========================== */
+
+form{
+    width:80%;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+label{
+    display:block;
+    margin-top:18px;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+input[type=text],
+input[type=email],
+input[type=tel],
+textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #bbb;
+    border-radius:8px;
+    transition:.3s;
+}
+
+input[type=text]:focus,
+input[type=email]:focus,
+input[type=tel]:focus,
+textarea:focus{
+
+    outline:none;
+    border-color:#3498db;
+    box-shadow:0 0 8px rgba(52,152,219,.5);
+}
+
+textarea{
+    resize:vertical;
+}
+
+.required{
+    color:red;
+}
+
+.declaration{
+    margin-top:15px;
+    line-height:1.8;
+}
+
+/* ==========================
+   DETAILS
+========================== */
+
+details{
+    background:#f8f9fa;
+    padding:12px;
+    border-radius:8px;
+}
+
+summary{
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* ==========================
+   FOOTER LINKS
+========================== */
+
+.page a,
+.list-container a,
+.tag-container a{
+    display:inline-block;
+    margin-top:15px;
+}
+
+/* ==========================
+   RESPONSIVE DESIGN
+========================== */
+
+@media(max-width:768px){
+
+    h1{
+        font-size:26px;
+    }
+
+    .menu{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .menu a{
+        width:90%;
+    }
+
+    form{
+        width:95%;
+    }
+
+    table{
+        display:block;
+        overflow-x:auto;
+    }
+}
